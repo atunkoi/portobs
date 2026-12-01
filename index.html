@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portofolio web dev.">
+  <title>Portfolio Bootstrap</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top agungilhams-navbar">
+    <div class="container">
+      <a class="navbar-brand agungilhams-brand" href="#home">portoBS<span>.</span></a>
+      <button class="navbar-toggler agungilhams-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#agungilhamsNav" aria-controls="agungilhamsNav" aria-expanded="false" aria-label="Buka navigasi">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="agungilhamsNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Keahlian</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Proyek</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Ulasan</a></li>
+          <li class="nav-item ms-lg-2"><a class="agungilhams-nav-button" href="#contact">Hubungi saya <i class="bi bi-arrow-up-right"></i></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section class="agungilhams-hero" id="home">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <div class="agungilhams-eyebrow"><span></span> PORTOFOLIO PRIBADI</div>
+            <p class="agungilhams-hero-kicker">Halo, saya Agung Ilhams as Atunk</p>
+            <h1>Mengubah ide menjadi <span>pengalaman digital.</span></h1>
+            <p class="agungilhams-hero-text">Saya mahasiswa yang tertarik pada pengembangan web, desain antarmuka, dan teknologi. Senang belajar, bereksperimen, dan membangun sesuatu yang bermanfaat.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a href="#portfolio" class="agungilhams-button">Lihat proyek <i class="bi bi-arrow-up-right"></i></a>
+              <a href="#about" class="agungilhams-text-link">Kenali saya <i class="bi bi-arrow-down-right"></i></a>
+            </div>
+            <div class="agungilhams-hero-note"><span class="agungilhams-status-dot"></span> Terbuka untuk belajar dan kolaborasi</div>
+          </div>
+          <div class="col-lg-5">
+            <div class="agungilhams-photo-wrap">
+              <div class="agungilhams-photo-shape"></div>
+              <div class="agungilhams-photo-frame">
+                <img src="assets/profile.jpg" alt="Foto profil Agung Ilhams" id="agungilhamsProfilePhoto">
+                <div class="agungilhams-photo-fallback" id="agungilhamsPhotoFallback">
+                  <i class="bi bi-person"></i><span>Ganti dengan foto profil</span>
+                </div>
+              </div>
+              <div class="agungilhams-photo-tag"><span>01 / 01</span><strong>Creative mind<br>in progress.</strong></div>
+              <div class="agungilhams-sparkle">✳</div>
+            </div>
+          </div>
+        </div>
+        <div class="agungilhams-hero-bottom">
+          <span>BERBASIS DI INDONESIA</span><span>WEB • DESIGN • TECHNOLOGY</span><a href="#features">SCROLL UNTUK JELAJAH <i class="bi bi-arrow-down"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="agungilhams-section agungilhams-features" id="features">
+      <div class="container">
+        <div class="agungilhams-section-top">
+          <div><div class="agungilhams-eyebrow"><span></span> WHAT I DO</div><h2>Hal yang saya <em>tekuni.</em></h2></div>
+          <p>Beberapa bidang yang sedang saya pelajari dan kembangkan melalui latihan maupun proyek.</p>
+        </div>
+        <div class="row g-3">
+          <div class="col-md-4"><article class="agungilhams-feature-card"><div class="agungilhams-feature-icon"><i class="bi bi-code-slash"></i></div><span class="agungilhams-card-number">01</span><h3>Web Development</h3><p>Membangun website responsif menggunakan HTML, CSS, JavaScript, Bootstrap, dan teknologi web lainnya.</p><div class="agungilhams-card-line"></div></article></div>
+          <div class="col-md-4"><article class="agungilhams-feature-card agungilhams-feature-yellow"><div class="agungilhams-feature-icon"><i class="bi bi-bezier2"></i></div><span class="agungilhams-card-number">02</span><h3>UI / UX Design</h3><p>Menyusun tampilan antarmuka yang rapi, mudah digunakan, dan memiliki karakter visual yang kuat.</p><div class="agungilhams-card-line"></div></article></div>
+          <div class="col-md-4"><article class="agungilhams-feature-card"><div class="agungilhams-feature-icon"><i class="bi bi-lightbulb"></i></div><span class="agungilhams-card-number">03</span><h3>Problem Solving</h3><p>Mencari solusi dari masalah, mencoba pendekatan baru, dan terus meningkatkan kualitas hasil kerja.</p><div class="agungilhams-card-line"></div></article></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="agungilhams-section agungilhams-about" id="about">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <div class="agungilhams-about-art">
+              <div class="agungilhams-about-big">A.</div>
+              <div class="agungilhams-about-sticker"><i class="bi bi-stars"></i><span>Stay curious.<br>Keep creating.</span></div>
+              <div class="agungilhams-about-caption">A LITTLE BIT<br>ABOUT ME —</div>
+            </div>
+          </div>
+          <div class="col-lg-7 agungilhams-about-copy">
+            <div class="agungilhams-eyebrow"><span></span> ABOUT ME</div>
+            <h2>Selalu ada hal baru untuk <em>dipelajari.</em></h2>
+            <p>Perkenalkan, saya Agung Ilhams. Saya memiliki ketertarikan pada dunia teknologi, khususnya pembuatan website dan desain digital. Bagi saya, setiap proyek adalah kesempatan untuk mencoba ide, memahami proses, dan menghasilkan karya yang lebih baik.</p>
+            <p>Saat ini saya terus mengembangkan kemampuan melalui perkuliahan, eksplorasi mandiri, dan pengerjaan berbagai proyek kecil.</p>
+            <div class="agungilhams-about-stats">
+              <div><strong>01<span>+</span></strong><small>Semangat belajar</small></div>
+              <div><strong>∞</strong><small>Ide untuk dicoba</small></div>
+              <div><strong>24/7</strong><small>Curiosity mode</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="agungilhams-section agungilhams-portfolio" id="portfolio">
+      <div class="container">
+        <div class="agungilhams-section-top">
+          <div><div class="agungilhams-eyebrow"><span></span> SELECTED WORKS</div><h2>Beberapa hal yang <em>dibuat.</em></h2></div>
+          <p>Proyek latihan dan tugas yang menjadi bagian dari proses belajar saya.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6"><article class="agungilhams-project-card"><div class="agungilhams-project-visual agungilhams-project-one"><div class="agungilhams-mini-window"><div class="agungilhams-mini-top"><i></i><i></i><i></i><span>dashboard.app</span></div><div class="agungilhams-mini-content"><div class="agungilhams-mini-sidebar"></div><div class="agungilhams-mini-main"><b></b><b></b><div></div><div></div></div></div></div><span class="agungilhams-project-index">PROJECT / 01</span></div><div class="agungilhams-project-info"><div><h3>Dashboard Penggajian</h3><p>Aplikasi sederhana untuk mengelola data karyawan dan penggajian.</p></div><span class="agungilhams-project-arrow"><i class="bi bi-arrow-up-right"></i></span></div><div class="agungilhams-tags"><span>Java</span><span>SQL</span><span>Web</span></div></article></div>
+          <div class="col-md-6"><article class="agungilhams-project-card"><div class="agungilhams-project-visual agungilhams-project-two"><div class="agungilhams-leaf-art"><i class="bi bi-leaf"></i><i class="bi bi-leaf"></i><i class="bi bi-leaf"></i><span>LEAF CLASSIFICATION</span><small> CNN · IMAGE PROCESSING</small></div><span class="agungilhams-project-index">PROJECT / 02</span></div><div class="agungilhams-project-info"><div><h3>Klasifikasi Jenis Daun</h3><p>Eksperimen klasifikasi citra daun menggunakan pendekatan CNN.</p></div><span class="agungilhams-project-arrow"><i class="bi bi-arrow-up-right"></i></span></div><div class="agungilhams-tags"><span>Python</span><span>TensorFlow</span><span>CNN</span></div></article></div>
+          <div class="col-md-6"><article class="agungilhams-project-card"><div class="agungilhams-project-visual agungilhams-project-three"><div class="agungilhams-order-art"><div><i class="bi bi-qr-code"></i><b>ORDER<br>YOUR FOOD</b></div><span>SCAN • ORDER • ENJOY</span></div><span class="agungilhams-project-index">PROJECT / 03</span></div><div class="agungilhams-project-info"><div><h3>Sistem Pemesanan QR</h3><p>Konsep pemesanan makanan digital melalui QR code pada meja.</p></div><span class="agungilhams-project-arrow"><i class="bi bi-arrow-up-right"></i></span></div><div class="agungilhams-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article></div>
+          <div class="col-md-6"><article class="agungilhams-project-card"><div class="agungilhams-project-visual agungilhams-project-four"><div class="agungilhams-portfolio-art"><span>YOUR</span><strong>IDEAS</strong><span>DESERVE A WEBSITE.</span><i class="bi bi-arrow-up-right"></i></div><span class="agungilhams-project-index">PROJECT / 04</span></div><div class="agungilhams-project-info"><div><h3>Personal Portfolio</h3><p>Website portofolio untuk menampilkan profil, kemampuan, dan karya.</p></div><span class="agungilhams-project-arrow"><i class="bi bi-arrow-up-right"></i></span></div><div class="agungilhams-tags"><span>Bootstrap</span><span>Responsive</span><span>UI</span></div></article></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL -->
+    <section class="agungilhams-section agungilhams-testimonials" id="testimonials">
+      <div class="container">
+        <div class="agungilhams-testimonial-box">
+          <div class="agungilhams-eyebrow"><span></span> KIND WORDS</div>
+          <div class="row align-items-end g-4">
+            <div class="col-lg-7"><h2>Proses yang baik selalu dimulai dari <em>kolaborasi.</em></h2><div class="agungilhams-quote-mark">“</div><blockquote>Bagian ini bisa diisi dengan ulasan dari teman satu tim, dosen, atau orang yang pernah bekerja sama dalam sebuah proyek.</blockquote><div class="agungilhams-quote-author"><span class="agungilhams-quote-avatar">?</span><div><strong>Nama pemberi ulasan</strong><small>Rekan proyek / kolaborator</small></div></div></div>
+            <div class="col-lg-5"><div class="agungilhams-testimonial-side"><i class="bi bi-chat-square-quote"></i><p>“Komunikasi yang baik, kemauan belajar, dan konsistensi adalah bagian penting dari setiap proses kreatif.”</p><span>— PERSONAL PRINCIPLE</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="agungilhams-footer" id="contact">
+      <div class="container">
+        <div class="agungilhams-footer-top">
+          <div><div class="agungilhams-eyebrow"><span></span> LET'S CONNECT</div><h2>Punya ide menarik?<br><em>Mari ngobrol.</em></h2></div>
+          <a class="agungilhams-footer-mail" href="mailto:emailkamu@example.com">atunkgege@gmail.com <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+        <div class="agungilhams-footer-bottom">
+          <p>Dirancang dan dibuat dengan rasa ingin tahu.</p>
+          <div class="agungilhams-socials"><a href="https://github.com/" aria-label="GitHub"><i class="bi bi-github"></i></a><a href="https://instagram.com/" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="https://linkedin.com/" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a></div>
+          <small>© <span id="agungilhamsYear"></span> Agung Ilhams. All rights reserved.</small>
+        </div>
+      </div>
+    </footer>
+  </main>
+  <button class="agungilhams-back-top" id="agungilhamsBackTop" aria-label="Kembali ke atas"><i class="bi bi-arrow-up"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+/* AGUNG ILHAMS PORTFOLIO — Bootstrap 5.3 */
+:root {
+  --agung-yellow: #f4c928;
+  --agung-yellow-soft: #ffe98a;
+  --agung-ink: #171714;
+  --agung-muted: #77766f;
+  --agung-paper: #f8f7f1;
+  --agung-white: #fffefa;
+  --agung-line: rgba(23, 23, 20, .13);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--agung-paper); color: var(--agung-ink); font-family: "DM Sans", sans-serif; }
+h1,h2,h3,.agungilhams-brand { font-family: "Space Grotesk", sans-serif; }
+a { color: inherit; text-decoration: none; }
+.agungilhams-navbar { background: rgba(248,247,241,.92); backdrop-filter: blur(16px); border-bottom: 1px solid var(--agung-line); padding: 17px 0; }
+.agungilhams-brand { font-size: 1.7rem; font-weight: 700; letter-spacing: -1.8px; }
+.agungilhams-brand span { color: #c49b00; }
+.agungilhams-navbar .nav-link { color: #55544e; font-size: .9rem; font-weight: 600; padding: 10px 13px !important; }
+.agungilhams-navbar .nav-link:hover { color: #b58e00; }
+.agungilhams-nav-button,.agungilhams-button { display: inline-flex; align-items: center; gap: 18px; background: var(--agung-yellow); color: var(--agung-ink); padding: 13px 18px; border-radius: 4px; font-weight: 700; font-size: .9rem; transition: .2s ease; }
+.agungilhams-nav-button:hover,.agungilhams-button:hover { background: var(--agung-ink); color: white; transform: translateY(-2px); }
+.agungilhams-toggler { border: 1px solid var(--agung-line); }
+.agungilhams-toggler:focus { box-shadow: none; }
+.agungilhams-hero { position: relative; padding: 155px 0 25px; overflow: hidden; }
+.agungilhams-hero:before { content: ""; position: absolute; width: 540px; height: 540px; border-radius: 50%; background: #f5e8b4; filter: blur(1px); right: -260px; top: 100px; z-index: -1; }
+.agungilhams-eyebrow { display: flex; align-items: center; gap: 10px; color: #77746a; font-size: .7rem; font-weight: 700; letter-spacing: 2px; }
+.agungilhams-eyebrow span { width: 23px; height: 3px; background: #d4a900; display: inline-block; }
+.agungilhams-hero-kicker { margin: 28px 0 8px; font-weight: 600; color: #65635c; }
+.agungilhams-hero h1 { max-width: 760px; font-size: clamp(3.2rem, 6vw, 5.8rem); line-height: .99; letter-spacing: -5px; font-weight: 700; }
+.agungilhams-hero h1 span { color: #b58e00; }
+.agungilhams-hero-text { max-width: 550px; color: var(--agung-muted); font-size: 1.04rem; line-height: 1.85; margin-top: 24px; }
+.agungilhams-text-link { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: .9rem; border-bottom: 1px solid #aaa69a; padding: 12px 0; }
+.agungilhams-text-link:hover { color: #a17d00; }
+.agungilhams-hero-note { margin-top: 46px; color: #77766f; font-size: .8rem; }
+.agungilhams-status-dot { display: inline-block; width: 8px; height: 8px; background: #6c9a59; border-radius: 50%; margin-right: 8px; box-shadow: 0 0 0 4px #e3eddb; }
+.agungilhams-photo-wrap { position: relative; max-width: 390px; margin: 0 auto; padding: 20px 20px 35px 0; }
+.agungilhams-photo-shape { position: absolute; inset: 0 0 35px 35px; background: var(--agung-yellow); transform: rotate(4deg); border-radius: 5px; }
+.agungilhams-photo-frame { position: relative; height: 450px; background: #e6d38a; border: 9px solid var(--agung-white); box-shadow: 0 18px 50px rgba(32,29,14,.12); overflow: hidden; }
+.agungilhams-photo-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: none; }
+.agungilhams-photo-frame img.agungilhams-photo-loaded { display: block; }
+.agungilhams-photo-fallback { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #6e5a12; background: linear-gradient(145deg,#f8df75,#e8bd20); font-weight: 700; }
+.agungilhams-photo-fallback i { font-size: 5rem; }
+.agungilhams-photo-fallback span { font-size: .8rem; }
+.agungilhams-photo-tag { position: absolute; right: -20px; bottom: 5px; z-index: 2; background: var(--agung-ink); color: white; padding: 15px 19px; display: flex; gap: 18px; align-items: center; }
+.agungilhams-photo-tag span { font-size: .65rem; color: var(--agung-yellow); }
+.agungilhams-photo-tag strong { font-family: "Space Grotesk"; font-size: .9rem; line-height: 1.3; }
+.agungilhams-sparkle { position: absolute; top: -18px; right: 5px; font-size: 3rem; color: #bd9500; }
+.agungilhams-hero-bottom { border-top: 1px solid var(--agung-line); margin-top: 90px; padding: 18px 0; display: flex; justify-content: space-between; gap: 15px; color: #89877f; font-size: .65rem; letter-spacing: 1.2px; font-weight: 700; }
+.agungilhams-hero-bottom a { color: var(--agung-ink); }
+.agungilhams-section { padding: 105px 0; }
+.agungilhams-section-top { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 42px; }
+.agungilhams-section-top h2,.agungilhams-about-copy h2,.agungilhams-testimonial-box h2 { font-size: clamp(2.5rem,4vw,4rem); letter-spacing: -2.7px; line-height: 1.05; margin: 18px 0 0; font-weight: 700; }
+.agungilhams-section-top h2 em,.agungilhams-about-copy h2 em,.agungilhams-testimonial-box h2 em,.agungilhams-footer h2 em { color: #b58e00; font-style: normal; }
+.agungilhams-section-top > p { max-width: 340px; color: var(--agung-muted); line-height: 1.7; margin: 0 0 5px; }
+.agungilhams-feature-card { position: relative; height: 100%; min-height: 270px; background: var(--agung-white); border: 1px solid var(--agung-line); padding: 30px; transition: .25s; }
+.agungilhams-feature-card:hover { transform: translateY(-7px); box-shadow: 0 18px 35px rgba(30,25,10,.07); }
+.agungilhams-feature-yellow { background: var(--agung-yellow); border-color: var(--agung-yellow); }
+.agungilhams-feature-icon { width: 48px; height: 48px; display: grid; place-items: center; background: var(--agung-paper); border-radius: 50%; font-size: 1.35rem; }
+.agungilhams-card-number { position: absolute; top: 35px; right: 30px; color: #aaa69a; font-size: .75rem; font-weight: 700; }
+.agungilhams-feature-card h3 { margin: 32px 0 12px; font-size: 1.35rem; font-weight: 700; }
+.agungilhams-feature-card p { color: #77766f; line-height: 1.75; font-size: .9rem; max-width: 330px; }
+.agungilhams-feature-yellow p,.agungilhams-feature-yellow .agungilhams-card-number { color: #61501a; }
+.agungilhams-card-line { height: 2px; width: 38px; background: var(--agung-yellow); margin-top: 22px; }
+.agungilhams-feature-yellow .agungilhams-card-line { background: var(--agung-ink); }
+.agungilhams-about { background: #eeede5; }
+.agungilhams-about-art { min-height: 400px; background: var(--agung-yellow); position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.agungilhams-about-big { font-family: "Space Grotesk"; font-size: 19rem; line-height: 1; font-weight: 700; letter-spacing: -25px; color: rgba(23,23,20,.12); }
+.agungilhams-about-sticker { position: absolute; top: 38px; right: 30px; width: 125px; height: 125px; border-radius: 50%; background: var(--agung-ink); color: white; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; transform: rotate(9deg); text-align: center; font-size: .72rem; font-weight: 600; }
+.agungilhams-about-sticker i { color: var(--agung-yellow); font-size: 1.3rem; }
+.agungilhams-about-caption { position: absolute; bottom: 25px; left: 28px; font-size: .7rem; line-height: 1.5; letter-spacing: 2px; font-weight: 700; }
+.agungilhams-about-copy > p { color: #6f6e67; line-height: 1.9; margin-top: 22px; }
+.agungilhams-about-stats { display: flex; gap: clamp(25px,5vw,65px); border-top: 1px solid var(--agung-line); margin-top: 35px; padding-top: 25px; }
+.agungilhams-about-stats div { display: flex; flex-direction: column; gap: 5px; }
+.agungilhams-about-stats strong { font-family: "Space Grotesk"; font-size: 2rem; }
+.agungilhams-about-stats strong span { color: #b58e00; }
+.agungilhams-about-stats small { color: #77766f; font-size: .72rem; }
+.agungilhams-portfolio { background: var(--agung-paper); }
+.agungilhams-project-card { height: 100%; }
+.agungilhams-project-visual { height: 285px; position: relative; display: grid; place-items: center; overflow: hidden; }
+.agungilhams-project-one { background: #dfe5d8; }
+.agungilhams-project-two { background: #e9d99c; }
+.agungilhams-project-three { background: #d8d8e7; }
+.agungilhams-project-four { background: #24241f; }
+.agungilhams-project-index { position: absolute; bottom: 17px; left: 20px; font-size: .62rem; font-weight: 700; letter-spacing: 1.5px; color: rgba(23,23,20,.6); }
+.agungilhams-project-four .agungilhams-project-index { color: #d9d5c9; }
+.agungilhams-mini-window { width: 72%; height: 72%; background: #fffefa; border-radius: 7px; box-shadow: 0 20px 40px #25251e25; overflow: hidden; transform: rotate(-3deg); }
+.agungilhams-mini-top { height: 28px; background: #292a25; display: flex; align-items: center; padding: 0 10px; gap: 4px; }
+.agungilhams-mini-top i { width: 5px; height: 5px; background: #f3c928; border-radius: 50%; }
+.agungilhams-mini-top span { color: white; font-size: 7px; margin-left: 9px; }
+.agungilhams-mini-content { display: flex; height: calc(100% - 28px); padding: 13px; gap: 12px; }
+.agungilhams-mini-sidebar { width: 23%; background: #e9e7dd; border-radius: 3px; }
+.agungilhams-mini-main { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.agungilhams-mini-main b { height: 22px; background: #f4d65f; border-radius: 3px; }
+.agungilhams-mini-main div { height: 55px; background: #eeeee8; border-radius: 3px; }
+.agungilhams-leaf-art { width: 220px; height: 220px; border-radius: 50%; border: 1px solid #6d7d3b; display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; color: #42552d; }
+.agungilhams-leaf-art i { position: absolute; font-size: 4rem; }
+.agungilhams-leaf-art i:nth-child(1) { transform: rotate(-35deg); left: 27px; top: 25px; }
+.agungilhams-leaf-art i:nth-child(2) { transform: rotate(30deg); right: 25px; top: 50px; }
+.agungilhams-leaf-art i:nth-child(3) { transform: rotate(5deg); bottom: 22px; left: 75px; }
+.agungilhams-leaf-art span,.agungilhams-leaf-art small { z-index: 1; background: #e9d99c; padding: 2px 5px; font-size: .6rem; font-weight: 700; letter-spacing: 1px; }
+.agungilhams-leaf-art small { font-size: .48rem; }
+.agungilhams-order-art { width: 72%; height: 70%; background: #f7f5ed; display: flex; flex-direction: column; align-items: center; justify-content: center; transform: rotate(3deg); box-shadow: 12px 14px 0 #b4b3c8; }
+.agungilhams-order-art div { display: flex; align-items: center; gap: 17px; }
+.agungilhams-order-art i { font-size: 4rem; }
+.agungilhams-order-art b { font-family: "Space Grotesk"; font-size: 1.35rem; line-height: 1; }
+.agungilhams-order-art > span { font-size: .55rem; letter-spacing: 2px; margin-top: 18px; }
+.agungilhams-portfolio-art { color: white; display: flex; flex-direction: column; line-height: .9; transform: rotate(-5deg); }
+.agungilhams-portfolio-art span { font-size: .75rem; letter-spacing: 4px; }
+.agungilhams-portfolio-art strong { color: var(--agung-yellow); font-family: "Space Grotesk"; font-size: 5rem; letter-spacing: -5px; }
+.agungilhams-portfolio-art i { position: absolute; right: -32px; top: 0; color: var(--agung-yellow); font-size: 2rem; }
+.agungilhams-project-info { display: flex; justify-content: space-between; align-items: center; gap: 15px; padding: 22px 0 13px; }
+.agungilhams-project-info h3 { font-size: 1.25rem; font-weight: 700; }
+.agungilhams-project-info p { color: var(--agung-muted); font-size: .86rem; margin: 0; }
+.agungilhams-project-arrow { width: 42px; height: 42px; flex: 0 0 42px; display: grid; place-items: center; border: 1px solid var(--agung-line); border-radius: 50%; transition: .2s; }
+.agungilhams-project-card:hover .agungilhams-project-arrow { background: var(--agung-yellow); border-color: var(--agung-yellow); transform: rotate(45deg); }
+.agungilhams-tags { display: flex; gap: 7px; flex-wrap: wrap; }
+.agungilhams-tags span { border: 1px solid var(--agung-line); border-radius: 30px; padding: 5px 11px; color: #77766f; font-size: .68rem; }
+.agungilhams-testimonials { padding-top: 20px; }
+.agungilhams-testimonial-box { background: #20201c; color: white; padding: clamp(30px,6vw,75px); position: relative; overflow: hidden; }
+.agungilhams-testimonial-box .agungilhams-eyebrow { color: #c3c0b4; }
+.agungilhams-testimonial-box h2 { max-width: 650px; }
+.agungilhams-quote-mark { color: var(--agung-yellow); font-family: Georgia,serif; font-size: 7rem; line-height: .8; margin-top: 45px; }
+.agungilhams-testimonial-box blockquote { color: #d2d0c8; font-family: "Space Grotesk"; font-size: 1.35rem; line-height: 1.6; max-width: 650px; }
+.agungilhams-quote-author { display: flex; align-items: center; gap: 12px; margin-top: 25px; }
+.agungilhams-quote-avatar { width: 42px; height: 42px; display: grid; place-items: center; background: var(--agung-yellow); color: var(--agung-ink); border-radius: 50%; font-weight: 700; }
+.agungilhams-quote-author div { display: flex; flex-direction: column; gap: 3px; }
+.agungilhams-quote-author strong { font-size: .85rem; }
+.agungilhams-quote-author small { color: #aaa89f; font-size: .72rem; }
+.agungilhams-testimonial-side { background: #303029; padding: 30px; border: 1px solid #48483e; }
+.agungilhams-testimonial-side i { color: var(--agung-yellow); font-size: 2rem; }
+.agungilhams-testimonial-side p { font-family: "Space Grotesk"; font-size: 1.2rem; line-height: 1.6; margin: 25px 0; }
+.agungilhams-testimonial-side span { color: #b6b2a4; font-size: .65rem; letter-spacing: 1.5px; }
+.agungilhams-footer { background: var(--agung-yellow); padding: 85px 0 25px; }
+.agungilhams-footer .agungilhams-eyebrow { color: #6e5b16; }
+.agungilhams-footer h2 { font-size: clamp(3rem,6vw,5.4rem); line-height: .98; letter-spacing: -4px; margin-top: 25px; font-weight: 700; }
+.agungilhams-footer h2 em { color: #6f5600; }
+.agungilhams-footer-mail { display: inline-flex; align-items: center; gap: 20px; font-weight: 700; border-bottom: 1px solid #7b6412; padding-bottom: 12px; }
+.agungilhams-footer-top { display: flex; align-items: end; justify-content: space-between; gap: 30px; padding-bottom: 75px; }
+.agungilhams-footer-bottom { border-top: 1px solid #b99a28; padding-top: 22px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.agungilhams-footer-brand { font-size: 1.5rem; }
+.agungilhams-footer-brand span { color: #6f5600; }
+.agungilhams-footer-bottom p { margin: 0; font-size: .8rem; color: #655315; }
+.agungilhams-socials { display: flex; gap: 17px; font-size: 1.1rem; }
+.agungilhams-socials a:hover { transform: translateY(-3px); }
+.agungilhams-footer-bottom small { color: #655315; font-size: .7rem; }
+.agungilhams-back-top { position: fixed; right: 22px; bottom: 22px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--agung-ink); color: white; display: none; z-index: 1000; box-shadow: 0 5px 20px #0002; }
+.agungilhams-back-top.agungilhams-show { display: block; }
+@media (max-width: 991px) {
+  .agungilhams-navbar .navbar-collapse { padding: 15px 0 5px; }
+  .agungilhams-navbar .nav-link { padding-left: 0 !important; }
+  .agungilhams-nav-button { margin-top: 8px; }
+  .agungilhams-hero { padding-top: 125px; }
+  .agungilhams-photo-wrap { max-width: 340px; }
+  .agungilhams-photo-frame { height: 390px; }
+}
+@media (max-width: 767px) {
+  .agungilhams-hero { padding-top: 115px; }
+  .agungilhams-hero h1 { letter-spacing: -3px; font-size: clamp(2.9rem,12vw,4.4rem); }
+  .agungilhams-hero-bottom { margin-top: 55px; flex-wrap: wrap; }
+  .agungilhams-hero-bottom span:nth-child(2) { display: none; }
+  .agungilhams-section { padding: 75px 0; }
+  .agungilhams-section-top { display: block; }
+  .agungilhams-section-top > p { margin-top: 20px; }
+  .agungilhams-about-art { min-height: 300px; }
+  .agungilhams-about-big { font-size: 14rem; }
+  .agungilhams-about-stats { gap: 25px; justify-content: space-between; }
+  .agungilhams-about-stats strong { font-size: 1.6rem; }
+  .agungilhams-project-visual { height: 240px; }
+  .agungilhams-footer-top { display: block; padding-bottom: 50px; }
+  .agungilhams-footer-mail { margin-top: 35px; }
+  .agungilhams-footer h2 { letter-spacing: -2.5px; }
+  .agungilhams-footer-bottom { align-items: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,*::before,*::after { transition-duration: .01ms !important; }
+}
